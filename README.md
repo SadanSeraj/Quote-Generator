@@ -2,7 +2,7 @@
 
 A clean, responsive **random quote generator** built with plain **HTML, CSS and JavaScript**. Get a fresh quote with one tap, go back to earlier ones, then copy or share your favourite.
 
-🔗 **Live demo:** [generaterandomquote.netlify.app](https://generaterandomquote.netlify.app/)
+🔗 **Live demo:** [quotebysadannetlify.app](https://quotebysadannetlify.app/)
 
 ---
 
