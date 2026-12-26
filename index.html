@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -42,4 +42,60 @@
     <script src="app.js"></script>
 </body>
 
+</html> -->
+
+<!-- Newer Version -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Quote Generator</title>
+    <meta
+      name="claude:search"
+      content="Random quote generator that shows an inspiring quote and its author in large serif type. Tap the button or press Space for a new quote, go back to earlier ones and copy a quote. Warm editorial look with a soft glowing background and light and dark themes. Works on phones, tablets and desktops."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="glow"><i></i><i></i></div>
+    <main class="app">
+      <header>
+        <p class="eyebrow">Daily inspiration</p>
+        <h1>Quotes</h1>
+        <p class="sub">Quotes that will inspire and enlighten you.</p>
+      </header>
+
+      <article class="card" id="card" aria-live="polite">
+        <span class="mark" aria-hidden="true">“</span>
+        <blockquote id="quote" data-size="m">
+          Life is about not knowing, having to change, taking the moment and
+          making the best of it, without knowing what’s going to happen next
+        </blockquote>
+        <p id="author">Gilda Radner</p>
+        <div class="meta">
+          <span id="count">Quote 1</span><span id="src">Starter quote</span>
+        </div>
+      </article>
+
+      <div class="actions">
+        <button type="button" class="primary" id="btn">
+          Generate new quote
+        </button>
+        <button type="button" class="sec" id="prev" disabled>← Back</button>
+        <button type="button" class="sec" id="copy">Copy</button>
+      </div>
+      <p id="toast" role="status"></p>
+      <footer>Made by Sadan Seraj</footer>
+    </main>
+    <script src="./app.js"></script>
+  </body>
 </html>
